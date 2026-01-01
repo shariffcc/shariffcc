@@ -67,8 +67,8 @@
 ![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white) -->
 <!-- ![Figma](https://img.shields.io/badge/Figma-FC427B?style=for-the-badge&logo=figma&logoColor=white) -->
 ### ⏳ Current Stats:
-<p><img align="left" src="https://github-readme-stats-six-azure-18.vercel.app/api/top-langs?username=sharifmrahat&show_icons=true&locale=en&layout=compact" alt="sharifmrahat" /></p>
+<p><img align="left" src="https://github-readme-stats-rust-pi-87.vercel.app/api/top-langs?username=sharifmrahat&show_icons=true&locale=en&layout=compact" alt="sharifmrahat" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats-six-azure-18.vercel.app/api?username=sharifmrahat&show_icons=true&locale=en" alt="sharifmrahat" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats-rust-pi-87.vercel.app/api?username=sharifmrahat&show_icons=true&locale=en" alt="sharifmrahat" /></p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sharifmrahat&label=Profile%20views&color=0e75b6&style=flat" alt="sharifmrahat" /> </p>
