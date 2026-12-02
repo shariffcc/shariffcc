@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shariff.cc"><img src="assets/banner.png" alt="Sharif: Technical Lead | Senior Software Engineer" width="100%" /></a>
+  <a href="https://shariff.cc"><img src="assets/banner.svg" alt="Sharif: Technical Lead | Senior Software Engineer" width="100%" /></a>
 </p>
 
 ### Hi, I'm Sharif 👋
@@ -18,12 +18,6 @@ Technical Lead and Senior Software Engineer with 5+ years of experience building
   <a href="mailto:mail@shariff.cc"><img alt="Email" src="https://img.shields.io/badge/mail@shariff.cc-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://discordapp.com/users/483956060986540032"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
-
-### 📝 Quick Reads
-
-Short slide explainers on frontend, backend, databases, system design, DevOps, AI and career. Read them all at **[shariff.cc/quick-reads](https://shariff.cc/quick-reads)**.
-
-- [Give your AI a project memory](https://shariff.cc/quick-reads/ai-project-memory) · Oct 2026
 
 ### 🧱 Stack
 
