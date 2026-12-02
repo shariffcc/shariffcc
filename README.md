@@ -22,8 +22,8 @@ Technical Lead and Senior Software Engineer with 5+ years of experience building
 ### 🧱 Stack
 
 **Frontend**<br/>
-<img alt="React" src="assets/stack/react.svg" height="28" /> <img alt="Next.js" src="assets/stack/next-js.svg" height="28" /> <img alt="Vue" src="assets/stack/vue.svg" height="28" /> <img alt="Nuxt" src="assets/stack/nuxt.svg" height="28" /> <img alt="Angular" src="assets/stack/angular.svg" height="28" /><br/>
-<img alt="Svelte" src="assets/stack/svelte.svg" height="28" /> <img alt="TypeScript" src="assets/stack/typescript.svg" height="28" /> <img alt="JavaScript" src="assets/stack/javascript.svg" height="28" /> <img alt="React Native" src="assets/stack/react-native.svg" height="28" /> <img alt="Flutter" src="assets/stack/flutter.svg" height="28" />
+<img alt="React" src="assets/stack/react.svg" height="28" /> <img alt="Next.js" src="assets/stack/next-js.svg" height="28" /> <img alt="Vue" src="assets/stack/vue.svg" height="28" /> <img alt="Nuxt" src="assets/stack/nuxt.svg" height="28" /> <img alt="Angular" src="assets/stack/angular.svg" height="28" /> <img alt="Svelte" src="assets/stack/svelte.svg" height="28" /><br/>
+<img alt="TypeScript" src="assets/stack/typescript.svg" height="28" /> <img alt="JavaScript" src="assets/stack/javascript.svg" height="28" /> <img alt="React Native" src="assets/stack/react-native.svg" height="28" /> <img alt="Flutter" src="assets/stack/flutter.svg" height="28" />
 
 **Backend**<br/>
 <img alt="Node.js" src="assets/stack/node-js.svg" height="28" /> <img alt="Express" src="assets/stack/express.svg" height="28" /> <img alt="NestJS" src="assets/stack/nestjs.svg" height="28" /> <img alt="Fastify" src="assets/stack/fastify.svg" height="28" /> <img alt="hapi" src="assets/stack/hapi.svg" height="28" /> <img alt="GraphQL" src="assets/stack/graphql.svg" height="28" /><br/>
